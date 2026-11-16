@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.sqlite3
+Simulador_Custo_Admissao_Dominio_SQLServer.zip
+simulador_custo_admissao_dominio/
+exemplo_relatorio_simulacao.pdf
+simulacao_admissao_*.pdf
